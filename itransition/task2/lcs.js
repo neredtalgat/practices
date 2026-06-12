@@ -1,0 +1,1 @@
+(a=>{s=a[0]||'';for(l=s.length;l>0;l--)for(i=0;i<=s.length-l;i++){t=s.slice(i,i+l);if(a.every(x=>x.includes(t)))return console.log(t)};console.log()})(process.argv.slice(2))
